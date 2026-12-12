@@ -1,0 +1,1 @@
+export default { content: ['./index.html','./src/**/*.{js,jsx}'], theme: { extend: { colors: { obsidian:'#0A0A0B', carbon:'#141417', line:'#26262B', forge:'#FF4D00', volt:'#D4FF00', ink:'#F4F4F6', steel:'#9CA3AF' }, fontFamily:{ display:['Oswald','sans-serif'], body:['Plus Jakarta Sans','sans-serif'] } } }, plugins: [] };
